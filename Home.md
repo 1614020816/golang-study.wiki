@@ -17,9 +17,9 @@
 
 
 `// 打印值  
-fmt Println("a = ", a)
+fmt Println("a = ", a)`
 
-// 打印类型 
+`// 打印类型 
 fmt Printf("type of a = %T\n", a)`
 
 ## 多变量声明方式
