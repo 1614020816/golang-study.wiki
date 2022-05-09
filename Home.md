@@ -17,6 +17,10 @@
 
 打印数据
 
+`//打印值
+ fmt Println("a = ", a)
+`
+
 `// 打印值 
  
 fmt Println("a = ", a)`
