@@ -8,7 +8,7 @@
 
 const (
 
-  BEIJING = iota   // iota = 0
+  BEIJING = 10 * iota   // iota = 0
 
   SHANGHAI         // iota = 1
 
@@ -21,12 +21,18 @@ const (
 等于
 
 const (
+
   BEIJING = 0
 
-  SHANGHAI = 1
+  SHANGHAI = 10 * 1
 
-  SHENZHEN = 2
+  SHENZHEN = 10 * 2
 
-  GUANGZHOU = 3
+  GUANGZHOU = 10 * 3
+
 )
+
+<img width="522" alt="image" src="https://user-images.githubusercontent.com/33151985/167676499-2c784979-5069-407f-9088-31b7bc61e8fe.png">
+
+`iota 只能配合 const() 使用`
 
