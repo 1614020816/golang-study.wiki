@@ -11,7 +11,7 @@
 )  // 引入多个包`
 
 `func main() {
-   fmt Println('hello go!')
-
-   time.Sleep(1 * time.Second)
+	// 表达式后面可加';'，也可不加，建议不加
+	fmt.Println('hello go!')
+	time.Sleep(1 * time.Second)
 }`
