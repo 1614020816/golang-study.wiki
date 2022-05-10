@@ -6,7 +6,7 @@
 
 2. 使用 const 定义一个枚举的时候，可以使用关键字 iota
 
-const (
+``const (
 
   BEIJING = 10 * iota   // iota = 0
 
@@ -16,7 +16,7 @@ const (
 
   GUANGZHOU        // iota = 3
 
-)
+)``
 
 等于
 
