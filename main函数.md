@@ -1,9 +1,10 @@
 ## 初见golang语法
 `package main`
 
-`// import fmt
+`// import fmt`
 
-// import time`
+`// import time`
+
 `import (
     fmt
     time
