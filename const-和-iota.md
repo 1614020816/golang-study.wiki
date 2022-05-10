@@ -20,17 +20,17 @@
 
 等于
 
-const (
+`const (`
 
-  BEIJING = 0
+  `BEIJING = 0`
 
-  SHANGHAI = 10 * 1
+  `SHANGHAI = 10 * 1`
 
-  SHENZHEN = 10 * 2
+  `SHENZHEN = 10 * 2`
 
-  GUANGZHOU = 10 * 3
+  `GUANGZHOU = 10 * 3`
 
-)
+`)`
 
 <img width="522" alt="image" src="https://user-images.githubusercontent.com/33151985/167676499-2c784979-5069-407f-9088-31b7bc61e8fe.png">
 
