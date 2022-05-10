@@ -1,6 +1,5 @@
 ## 初见golang语法
-`
-package main
+`package main
 
 // import fmt
 // import time
