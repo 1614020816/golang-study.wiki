@@ -1,16 +1,18 @@
 ## 初见golang语法
-`package main
+`package main`
 
-// import fmt
+`// import fmt
 
-// import time
-import (
+// import time`
+`import (
     fmt
     time
-)
+)`
 
-func main() {
+`func main() {
+
    fmt Println('hello go!')
 
    time.Sleep(1 * time.Second)
+
 }`
