@@ -11,9 +11,7 @@
 )  // 引入多个包`
 
 `func main() {
-
    fmt Println('hello go!')
 
    time.Sleep(1 * time.Second)
-
 }`
