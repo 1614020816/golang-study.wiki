@@ -10,11 +10,14 @@
 
 `  BEIJING = 10 * iota   // iota = 0`
 
-`  SHANGHAI         // iota = 1`
+` 
+SHANGHAI         // iota = 1`
 
-`  SHENZHEN         // iota = 2`
+`  
+SHENZHEN         // iota = 2`
 
-`  GUANGZHOU        // iota = 3`
+`  
+GUANGZHOU        // iota = 3`
 
 `)`
 
