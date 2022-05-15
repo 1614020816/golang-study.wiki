@@ -29,3 +29,25 @@
 * 动态数组
 
 `array[0] = 100   // 使用函数中的形参修改会影响原数组：指针传递`
+
+## slice 的四种声明方式
+
+1. 声明slice是一个切片，并且初始化，默认值是1， 2， 3. 长度len是3
+
+`slice := []int{1, 2, 3}`
+
+2. 声明slice是一个切片，但是并没有给slice分配空间
+
+`var slice1 []int`
+
+* 使用的时候需要使用make给slice开辟空间
+
+`slice = make([]int, 3)`
+
+3. 声明slice是一个切片, 同时给slice分配空间，3个空间，初始值是0
+
+`var slice []int = make([]int, 3)`
+
+4. 声明slice是一个切片, 同时给slice分配空间，3个空间，初始值是0，通过 := 推导出slice是一个切片
+
+`slice := make([]int 3)`
