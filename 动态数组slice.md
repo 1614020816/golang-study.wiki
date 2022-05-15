@@ -51,3 +51,19 @@
 4. 声明slice是一个切片, 同时给slice分配空间，3个空间，初始值是0，通过 := 推导出slice是一个切片
 
 `slice := make([]int 3)`
+
+## slice 的使用方式
+
+### 切片容量的追加
+
+1. len 和 cap(容量)
+
+<img width="590" alt="image" src="https://user-images.githubusercontent.com/33151985/168482785-e3789fa2-4226-4350-94c5-f8c7ef9903cb.png">
+
+* len 表示左指针至右指针之间的距离
+* cap 表示左指针至底层数组之间的距离
+
+2. 切片的扩容机制
+
+* 使用append给切片追加元素
+* 如果长度增加后超过容量，则将容量增加2倍
