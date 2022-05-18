@@ -19,3 +19,23 @@
 `myMap2 := make(map[int]string){
     1: "map"
 }`
+
+## map 的基本操作
+
+定义完成一个map之后
+
+1. 添加
+
+`map[1] = "js"`
+
+2. 遍历: 遍历出map的键值对
+
+`for key, value := range map {}`
+
+3. 修改
+
+`map[1] = "html"`
+
+4. 删除
+
+`delete(map, 1)`
