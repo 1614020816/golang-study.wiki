@@ -25,3 +25,15 @@
 <img width="595" alt="image" src="https://user-images.githubusercontent.com/33151985/169698200-a9bb6f85-54cc-4b1d-a449-9d7551edca99.png">
 
 3. 在json中的应用
+
+* 使用json注释结构体的元素
+
+<img width="511" alt="image" src="https://user-images.githubusercontent.com/33151985/169699104-9d4e7a01-d01e-4918-93d8-c762751a6499.png">
+
+* 将结构体解码为json
+
+<img width="862" alt="image" src="https://user-images.githubusercontent.com/33151985/169699135-77dbfa90-ade4-4963-8f1a-ade22f30ac80.png">
+
+* 将json编码为结构体
+
+<img width="692" alt="image" src="https://user-images.githubusercontent.com/33151985/169699198-3864b3fd-3c2b-4191-99cf-f0c7200e2fd1.png">
