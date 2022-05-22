@@ -14,3 +14,14 @@
 
 <img width="781" alt="image" src="https://user-images.githubusercontent.com/33151985/169691430-28188c4e-9ee8-413c-9268-2cd734c1751b.png">
 
+## 结构体标签
+
+1. 写法
+
+<img width="448" alt="image" src="https://user-images.githubusercontent.com/33151985/169698188-d0d1a034-2b31-4749-8774-70b5d229fdb6.png">
+
+2. 固定解析
+
+<img width="595" alt="image" src="https://user-images.githubusercontent.com/33151985/169698200-a9bb6f85-54cc-4b1d-a449-9d7551edca99.png">
+
+
